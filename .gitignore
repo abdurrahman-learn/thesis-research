@@ -1,0 +1,44 @@
+# OS & Editor
+.DS_Store
+.ipynb_checkpoints/
+*.swp
+*.swo
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Model checkpoints & large logs
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.log
+runs/
+outputs/
+
+# Local research data; keep documentation and manifest templates
+**/data/primary/images/**
+!**/data/primary/images/README.md
+!**/data/primary/images/image-manifest.csv
+**/data/primary/tabular/**
+!**/data/primary/tabular/README.md
+**/data/secondary/images/**
+!**/data/secondary/images/README.md
+!**/data/secondary/images/image-manifest.csv
+**/data/secondary/tabular/**
+!**/data/secondary/tabular/README.md
