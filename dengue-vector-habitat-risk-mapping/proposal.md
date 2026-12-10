@@ -18,7 +18,7 @@ Identify licensed external image and tabular datasets with a valid record-level 
 
 ## Stage 2 — Primary-data study
 
-After ethics, access, and community/site permissions are approved, collect real-world site photographs and corresponding inspection/environmental forms using the protocol in `data/primary/collection-protocol.md`. Avoid photographing people, household identifiers, or precise private locations. Freeze the model and analysis plan after Stage 1; evaluate on held-out sites and collection periods without tuning on the primary test set.
+After ethics, access, and community/site permissions are approved, collect real-world site photographs and corresponding inspection/environmental forms using the protocol in `data/README.md`. Avoid photographing people, household identifiers, or precise private locations. Freeze the model and analysis plan after Stage 1; evaluate on held-out sites and collection periods without tuning on the primary test set.
 
 ## Evaluation and contribution
 

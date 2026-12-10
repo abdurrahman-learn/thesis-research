@@ -20,12 +20,11 @@ These are research proposals and project scaffolds. No models have been trained 
 
 ## Structure & workflow
 
-Each project follows a standard layout:
+Each project follows a minimal, standard layout:
 
-1. **Proposal & data (`proposal.md`, `data/`):** Research design, collection protocols, and dataset registers.
-2. **Configs & experiments (`configs/`, `notebooks/`, `experiments/`):** Exploratory analysis, baselines, and multimodal fusion runs.
-3. **Results (`results/`):** Evaluation metrics, figure indices, and stage comparisons.
-4. **Dissemination (`reports/`, `presentations/`):** IEEE paper drafts and presentation outlines.
+1. **Proposal & data (`proposal.md`, `data/`):** Research design, data documentation, and image manifests.
+2. **Notebooks (`notebooks/`):** Staged Jupyter notebooks (`01`–`04`) for data audit, preliminary analysis, development, and held-out evaluation.
+3. **Dissemination (`reports/`, `presentations/`):** IEEE paper drafts and presentation outlines.
 
 ## Tools & setup
 
@@ -34,7 +33,7 @@ Each project follows a standard layout:
 
 ## Guidelines & contributing
 
-- **Reproducibility:** Track hyperparameters, splits, and random seeds in `configs/`.
+- **Reproducibility:** Record data versions, splits, and random seeds inside the notebooks.
 - **Data & safety:** Never commit private, clinical, or third-party datasets; document provenance and preserve validation safeguards.
 - **Contributions:** Open an issue to discuss substantial changes before submitting a pull request.
 
