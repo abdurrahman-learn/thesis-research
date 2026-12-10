@@ -14,40 +14,29 @@ Proposed multimodal AI/ML research combining images with clinical, environmental
 | [Neuro-Symbolic Tuberculosis Screening](./neuro-symbolic-tuberculosis-screening/) | Explore auditable screening support. | Chest X-rays and clinical features; vision, tabular, and clinician-reviewed rules. |
 | [Rice Crop Disease Detection](./rice-crop-disease-detection/) | Support early crop-health assessment. | Field imagery and agronomic observations; vision, tabular, and fusion models. |
 
-## Project status
+## Status
 
-These are research proposals and project scaffolds. No models have been trained or validated, and the ideas are not intended for clinical, public-safety, or agricultural decisions. See each project's `README.md` and `proposal.md` for its research question, protocols, and evaluation plan.
+These are research proposals and project scaffolds. No models have been trained or validated, and outputs are not intended for clinical, public-safety, or agricultural decisions. See each project's `README.md` and `proposal.md` for details.
 
-## Getting started
+## Structure & workflow
 
-Choose a project above and read its documentation before using its notebooks or data. Each project has its own dependencies and setup instructions in its `README.md`.
+Each project follows a standard layout:
 
-## Research workflow
+1. **Proposal & data (`proposal.md`, `data/`):** Research design, collection protocols, and dataset registers.
+2. **Configs & experiments (`configs/`, `notebooks/`, `experiments/`):** Exploratory analysis, baselines, and multimodal fusion runs.
+3. **Results (`results/`):** Evaluation metrics, figure indices, and stage comparisons.
+4. **Dissemination (`reports/`, `presentations/`):** IEEE paper drafts and presentation outlines.
 
-Each project follows a standard directory layout that reflects the end-to-end research process:
+## Tools & setup
 
-1. **Proposal & protocol (`proposal.md`, `data/`)**: Define the research question, data collection protocols, and secondary dataset registers.
-2. **Configuration & experimentation (`configs/`, `notebooks/`, `experiments/`)**: Run exploratory analysis, baseline models, and multimodal fusion experiments using isolated environments.
-3. **Evaluation & outputs (`results/`)**: Store evaluation metrics, figures, and experiment summaries.
-4. **Reporting & dissemination (`reports/`, `presentations/`)**: Compile formal written reports and slide decks from validated findings.
+- **Stack:** Python 3 (`venv`), PyTorch, `torchvision`, `scikit-learn`, `pandas`, `numpy`, `Pillow`, `matplotlib`, `ipykernel`
+- **Setup:** Each project uses its own isolated `.venv` and `requirements.txt`. See the target project's `README.md` before running notebooks.
 
-## Tools & environment
+## Guidelines & contributing
 
-Projects are built around a Python-based ML/research stack, with exact dependencies pinned per project in each folder's `requirements.txt`:
-
-- **Core ML & data:** Python 3 (`venv`), PyTorch, `torchvision`, `scikit-learn`, `pandas`, `numpy`, `Pillow`
-- **Visualization & notebooks:** `matplotlib`, `ipykernel` (Jupyter / VS Code)
-
-## Reproducibility & guidelines
-
-- **Isolate environments:** Create a dedicated `.venv` inside each project directory using its `requirements.txt` rather than sharing environments across projects.
-- **Track configurations:** Keep hyperparameters, splits, and random seeds in `configs/` so experiments can be rerun consistently.
-- **Protect data & provenance:** Never commit private, clinical, or third-party datasets to Git; document data sources, licenses, and collection protocols in `data/`.
-- **Preserve safety & ethics:** Follow each project's validation plan and avoid using unvalidated prototypes for clinical, public-safety, or agricultural decisions.
-
-## Contributing
-
-Community contributions are welcome. Open an issue to discuss substantial changes before submitting a pull request. Please document dataset provenance and licensing, do not commit private or sensitive data, and preserve the projects' ethics and validation safeguards.
+- **Reproducibility:** Track hyperparameters, splits, and random seeds in `configs/`.
+- **Data & safety:** Never commit private, clinical, or third-party datasets; document provenance and preserve validation safeguards.
+- **Contributions:** Open an issue to discuss substantial changes before submitting a pull request.
 
 ## License
 
