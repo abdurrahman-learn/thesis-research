@@ -40,3 +40,7 @@ Each project follows a minimal, standard layout:
 ## License
 
 Original code and documentation are available under the [MIT License](./LICENSE). Datasets, images, and other third-party materials are not covered by this license; follow their respective terms.
+
+## Contact
+
+For questions or collaboration inquiries, contact [learn.abdurrahman@gmail.com](mailto:learn.abdurrahman@gmail.com).
